@@ -1,0 +1,144 @@
+.home-main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+}
+
+/* Seção do Catálogo */
+.secao-catalogo {
+    margin-bottom: 5rem;
+}
+
+.catalogo-topo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.catalogo-topo h2 {
+    color: var(--cor-texto-principal);
+    font-size: 2rem;
+    margin-bottom: 1.25rem;
+}
+
+.input-busca {
+    width: 100%;
+    max-width: 500px;
+    background-color: var(--cor-superficie);
+    border: 1px solid var(--cor-borda);
+    color: var(--cor-texto-principal);
+    padding: 0.85rem 1.2rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input-busca::placeholder {
+    color: var(--cor-texto-secundario);
+}
+
+.input-busca:focus {
+    border-color: var(--cor-destaque);
+    box-shadow: 0 0 0 3px rgba(234, 179, 8, 0.15);
+}
+
+.contador-produtos {
+    color: var(--cor-texto-secundario);
+    font-size: 0.9rem;
+    margin-top: 0.75rem;
+}
+
+.mensagem-status {
+    text-align: center;
+    color: var(--cor-texto-secundario);
+    font-size: 1.1rem;
+    padding: 3rem 1rem;
+    background-color: var(--cor-superficie);
+    border: 1px dashed var(--cor-borda);
+    border-radius: 10px;
+}
+
+/* Grid Responsivo dos Produtos */
+.grid-produtos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.75rem;
+}
+
+/* Seção de Cadastro */
+.secao-cadastro {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: var(--cor-superficie);
+    border: 1px solid var(--cor-borda);
+    border-radius: 12px;
+    padding: 2.5rem 2rem;
+}
+
+.secao-cadastro h2 {
+    color: var(--cor-texto-principal);
+    font-size: 1.75rem;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.subtitulo-cadastro {
+    color: var(--cor-texto-secundario);
+    text-align: center;
+    font-size: 0.95rem;
+    margin-bottom: 2rem;
+}
+
+.form-cadastro {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.form-cadastro input {
+    width: 100%;
+    background-color: var(--cor-fundo);
+    border: 1px solid var(--cor-borda);
+    color: var(--cor-texto-principal);
+    padding: 0.85rem 1rem;
+    border-radius: 6px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.form-cadastro input::placeholder {
+    color: var(--cor-texto-secundario);
+}
+
+.form-cadastro input:focus {
+    border-color: var(--cor-destaque);
+}
+
+.form-cadastro button {
+    margin-top: 0.5rem;
+    background-color: var(--cor-destaque);
+    color: #121316;
+    border: none;
+    padding: 0.9rem 1.5rem;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.form-cadastro button:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+/* Responsividade Mobile */
+@media (max-width: 600px) {
+    .secao-cadastro {
+        padding: 2rem 1.25rem;
+    }
+}

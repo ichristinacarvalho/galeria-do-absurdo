@@ -1,0 +1,30 @@
+/* Variáveis da Paleta */
+:root {
+  --cor-fundo: #121316;
+  --cor-superficie: #1E2025;
+  --cor-borda: #2F333D;
+  --cor-destaque: #EAB308;
+  --cor-texto-principal: #F3F4F6;
+  --cor-texto-secundario: #9CA3AF;
+  --cor-sucesso: #10B981;
+}
+
+/* Reset Global */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto-principal);
+  font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  min-height: 100vh;
+}
